@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:6a11cb&height=200&section=header&text=Hi%20👋%2C%20I'm%20Shushant&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20Developer%20·%20Self-taught%20·%20Caffeine-powered&descAlignY=60&descSize=16" alt="Hi, I'm Shushant" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:6a11cb&height=200&section=header&text=Hi%20👋%2C%20I'm%20Shushant&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Engineer%20·%20React%20·%20Node.js%20·%20NestJS&descAlignY=60&descSize=16" alt="Hi, I'm Shushant" width="100%" />
 
 <a href="https://github.com/WizardIsHere">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=520&lines=Keep+grinding%2C+that's+my+Ninja+Way+🥷;Building+things+for+the+web;Learning+Docker+in+public;Dattebayo!+🍥" alt="Typing SVG" />
