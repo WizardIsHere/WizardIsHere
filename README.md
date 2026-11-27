@@ -1,47 +1,72 @@
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:6a11cb&height=200&section=header&text=Hi%20👋%2C%20I'm%20Shushant&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fullstack%20Developer%20·%20Self-taught%20·%20Caffeine-powered&descAlignY=60&descSize=16" alt="Hi, I'm Shushant" width="100%" />
 
-<h1 align="center">Hi 👋, I'm Shushant </h1>
-<h3 align="center">A Fullstack  Developer.</h3>
+<a href="https://github.com/WizardIsHere">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=520&lines=Keep+grinding%2C+that's+my+Ninja+Way+🥷;Building+things+for+the+web;Learning+Docker+in+public;Dattebayo!+🍥" alt="Typing SVG" />
+</a>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=wizardishere&label=Profile%20views&color=0e75b6&style=flat" alt="wizardishere" /> </p>
-<div style="width:100%;height:0;padding-bottom:56%;position:relative;"><img align="right" src="https://c.tenor.com/2mvMfV8_KW0AAAAC/kakashi-hatake-naruto.gif" width="350px" height="200%" style="position:absolute" frameBorder="0" class="giphy-embed"></img></div>
+<br/>
 
+<img src="https://komarev.com/ghpvc/?username=wizardishere&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
+<a href="https://wizardishere.github.io/"><img src="https://img.shields.io/badge/Portfolio-wizardishere.github.io-6a11cb?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
 
-- ☕ A life that is very dependent upon **Caffeine.**
+</div>
 
-- 🌱 I’m currently learning **Docker || Self taught**
+---
 
-- 🥷  **Keep Grinding thats my Ninja Way.**
+## 🥷 About me
 
-- 👯 I’m looking to collaborate on **projects**
+| | |
+|---|---|
+| ☕ | A life that is very dependent upon **caffeine** |
+| 🌱 | Currently learning **Docker** (self-taught) |
+| 👯 | Looking to **collaborate** on projects |
+| 🤝 | Looking for **project ideas**, send them my way |
+| 👨‍💻 | My projects live at [wizardishere.github.io](https://wizardishere.github.io/) *(still under development)* |
+| 💬 | Ask me about **anything**, always happy to help |
+| ⚡ | Fun fact: into anime, **"DATTEBAYO!"** |
 
-- 🤝 I’m looking for help with **project ideas😭.**
+<div align="center">
+  <img src="https://c.tenor.com/2mvMfV8_KW0AAAAC/kakashi-hatake-naruto.gif" width="320" alt="Kakashi Hatake" />
+</div>
 
-- 👨‍💻 All of my projects are available at(still under development): [https://wizardishere.github.io/](https://wizardishere.github.io/)
+---
 
-- 💬 Ask me about **Anything, Always happy to help.**
+## 🛠️ Languages & Tools
 
-- 📫 How to reach me **mshushant236@gmail.com**
+<div align="center">
 
-- ⚡ Fun fact: **Into Anime "DATTEBAYO"**
+<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,python,c,cpp,bootstrap,mysql,linux,git,figma,ps,docker&perline=7" alt="Languages and tools" />
 
+</div>
 
+---
 
+## 📊 GitHub Stats
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/wizardishere" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="@wizardishere" height="30" width="40" /></a>
-<a href="https://dev.to/@wizardishere" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="@wizardishere" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/m-shushant-bba9501a1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="m-shushant-bba9501a1" height="30" width="40" /></a>
-<a href="https://instagram.com/wizard_ishere" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="@wizard_ishere" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/m_shushant?hr_r=1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="@m_shushant" height="30" width="40" /></a>
-</p>
+<div align="center">
 
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=wizardishere&show_icons=true&theme=tokyonight&hide_border=true&locale=en" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wizardishere&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=wizardishere&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
+</div>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=wizardishere&show_icons=true&locale=en" alt="wizardishere" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=wizardishere&" alt="wizardishere" /></p>
+## 🌐 Connect with me
+
+<div align="center">
+
+<a href="https://linkedin.com/in/m-shushant-bba9501a1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://dev.to/@wizardishere"><img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV.to" /></a>
+<a href="https://codepen.io/wizardishere"><img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen" /></a>
+<a href="https://www.hackerrank.com/m_shushant?hr_r=1"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
+<a href="https://instagram.com/wizard_ishere"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="mailto:mshushant236@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:0e75b6&height=100&section=footer" width="100%" alt="" />
